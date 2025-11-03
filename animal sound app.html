@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Animal Sound App</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: sans-serif;
+    }
+    img {
+      width: 200px;
+      margin: 20px;
+      cursor: pointer;
+     border-radius: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Tap an Animal to Hear Its Sound</h1>
+ 
+
+
+  <img src="cat.png" alt="Cat" onclick="playSound('cat-meow-401729.mp3')">
+  <img src="dog.png" alt="Dog" onclick="playSound('doggy bark - QuickSounds.com.mp3')">
+  <img src="Cow.png" alt="Cow" onclick="playSound('cow-mooing-343423.mp3')">
+  <img src="bear.png" alt="Bear" onclick="playSound('bear-356010.mp3')">
+  <img src="eagle.png" alt="Eagle" onclick="playSound('eagle-355831.mp3')">
+  <img src="buffalo.png" alt="Buffalo" onclick="playSound('animals-buffalo-sound-232390.mp3')">
+  <img src="sloth.png" alt="Sloth" onclick="playSound('sloth-inspired-imaginary-sound-no2-124166.mp3')">
+  <img src="sheep.png" alt="Sheep" onclick="playSound('sheep-352668.mp3')">
+  <img src="Rabbit.png" alt="Rabbit" onclick="playSound('rabbit-sounds-358172.mp3')">
+  <img src="peacock.png" alt="Peacock" onclick="playSound('peacock-call-sound-effect-238053.mp3')">
+  <img src="lion.png" alt="Lion" onclick="playSound('lion-snarl-growl-354324.mp3')">
+  <img src="horse.png" alt="Horse" onclick="playSound('horse-neigh-390297.mp3')">
+  <img src="pig.png" alt="Pig" onclick="playSound('creepy-pig-roar-229155.mp3')">
+  <img src="goat.png" alt="Goat" onclick="playSound('goat-baa-390303.mp3')">
+  <img src="hamster.png" alt="Hamster" onclick="playSound('hamster-33794.mp3')">
+  <img src="steve.png" alt="steve" onclick="playSound('i-am-steve-minecraft-movie.mp3')">
+  <img src="monkey,png.webp" alt="Monkey" onclick="playSound('monkey-128368.mp3')">
+
+
+  <script>
+    function playSound(src) {
+      const audio = new Audio(src)
+      audio.play();
+    }
+  </script>
+</body>
+</html>
